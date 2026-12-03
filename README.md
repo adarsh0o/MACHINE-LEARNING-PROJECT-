@@ -1,4 +1,3 @@
-# MACHINE-LEARNING-PROJECT-
 """
 STUDENT MARKS PREDICTION SYSTEM
 Group 1 | Roll Nos. 1, 2
@@ -116,4 +115,3 @@ plt.xticks(rotation=20, ha="right")
 plt.tight_layout()
 plt.savefig("model_coefficients.png", dpi=150)
 plt.show()
-
